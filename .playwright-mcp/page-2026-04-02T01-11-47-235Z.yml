@@ -1,0 +1,127 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e5]:
+      - heading "React Component Generator" [level=1] [ref=e7]
+      - generic [ref=e9]:
+        - generic [ref=e15]:
+          - generic [ref=e51]:
+            - generic [ref=e54]: Create a counter component
+            - img [ref=e57]
+          - generic [ref=e60]:
+            - img [ref=e63]
+            - generic [ref=e68]:
+              - paragraph [ref=e70]: This is a static response. You can place an Anthropic API key in the .env file to use the Anthropic API for component generation. Let me create an App.jsx file to display the component.
+              - generic [ref=e73]: str_replace_editor
+              - separator [ref=e74]
+              - paragraph [ref=e76]: I'll create a Counter component for you.
+              - generic [ref=e79]: str_replace_editor
+              - separator [ref=e80]
+              - paragraph [ref=e82]: Now let me enhance the component with better styling.
+              - generic [ref=e85]: str_replace_editor
+              - separator [ref=e86]
+              - generic [ref=e87]:
+                - paragraph [ref=e88]: "Perfect! I've created:"
+                - list [ref=e89]:
+                  - listitem [ref=e90]:
+                    - strong [ref=e91]: Counter.jsx
+                    - text: "- A fully-featured counter component"
+                  - listitem [ref=e97]:
+                    - strong [ref=e98]: App.jsx
+                    - text: "- The main app file that displays the component"
+                - paragraph [ref=e99]: The component is now ready to use. You can see the preview on the right side of the screen.
+        - generic [ref=e23]:
+          - textbox "Describe the React component you want to create..." [ref=e24]
+          - button [disabled] [ref=e25]:
+            - img [ref=e26]
+    - separator [ref=e29]
+    - generic [ref=e31]:
+      - generic [ref=e32]:
+        - tablist [ref=e34]:
+          - tab "Preview" [ref=e35]
+          - tab "Code" [selected] [ref=e36]
+        - generic [ref=e37]:
+          - button "Sign In" [ref=e38]
+          - button "Sign Up" [ref=e39]
+      - generic [ref=e100]:
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108] [cursor=pointer]:
+              - img [ref=e109]
+              - img [ref=e111]
+              - generic [ref=e113]: components
+            - generic [ref=e116] [cursor=pointer]:
+              - img [ref=e117]
+              - generic [ref=e122]: Counter.jsx
+          - generic [ref=e124] [cursor=pointer]:
+            - img [ref=e125]
+            - generic [ref=e130]: App.jsx
+        - separator [ref=e131]
+        - code [ref=e136]:
+          - generic [ref=e137]:
+            - generic [ref=e139]:
+              - generic [ref=e270]: "1"
+              - generic [ref=e146]: "2"
+              - generic [ref=e272]:
+                - generic [ref=e273] [cursor=pointer]: 
+                - generic [ref=e274]: "3"
+              - generic [ref=e276]: "4"
+              - generic [ref=e278]: "5"
+              - generic [ref=e279]:
+                - generic [ref=e280] [cursor=pointer]: 
+                - generic [ref=e281]: "6"
+              - generic [ref=e167]: "7"
+              - generic [ref=e169]: "8"
+              - generic [ref=e171]: "9"
+              - generic [ref=e282]:
+                - generic [ref=e283] [cursor=pointer]: 
+                - generic [ref=e284]: "10"
+              - generic [ref=e287]: "11"
+              - generic [ref=e289]: "12"
+              - generic [ref=e291]: "13"
+              - generic [ref=e292]:
+                - generic [ref=e293] [cursor=pointer]: 
+                - generic [ref=e294]: "14"
+              - generic [ref=e296]: "15"
+              - generic [ref=e298]: "16"
+              - generic [ref=e300]: "17"
+              - generic [ref=e301]:
+                - generic [ref=e302] [cursor=pointer]: 
+                - generic [ref=e303]: "18"
+              - generic [ref=e304]:
+                - generic [ref=e305] [cursor=pointer]: 
+                - generic [ref=e306]: "19"
+              - generic [ref=e311]: "20"
+              - generic [ref=e316]: "21"
+            - generic [ref=e228]:
+              - generic [ref=e398]: "import { useState } from"
+              - generic [ref=e400]: "'react';"
+              - generic [ref=e402]: "const Counter = () => {"
+              - generic [ref=e404]: const [count, setCount]
+              - generic [ref=e407]: "const increment = () => {"
+              - generic [ref=e409]: setCount(count + 1);
+              - generic [ref=e411]: "};"
+              - generic [ref=e414]: "const decrement = () => {"
+              - generic [ref=e416]: = useState(0);
+              - generic [ref=e418]: setCount(count - 1);
+              - generic [ref=e420]: "};"
+              - generic [ref=e423]: "const reset = () => {"
+              - generic [ref=e425]: setCount(0);
+              - generic [ref=e427]: "};"
+              - generic [ref=e430]: return (
+              - generic [ref=e432]: <div className="flex
+              - generic [ref=e434]: flex-col items-center
+              - generic [ref=e436]: p-6 bg-white
+              - generic [ref=e438]: rounded-lg shadow-md">
+              - generic [ref=e440]: <h2
+              - generic [ref=e442]: className="text-2xl
+              - generic [ref=e444]: font-bold
+              - generic [ref=e446]: mb-4">Counter</h2>
+              - generic [ref=e448]: <div
+              - generic [ref=e450]: className="text-4xl
+              - generic [ref=e452]: font-bold mb-6">
+              - generic [ref=e454]: "{count}</div>"
+            - textbox "Editor content" [ref=e267]: export default Counter;
+  - alert [ref=e50]
+  - generic [ref=e268]:
+    - alert
+    - alert
